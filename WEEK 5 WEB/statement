@@ -1,0 +1,52 @@
+// 1. Statements
+
+// let instructor ='Eddy';
+
+// 2. Case sensitivity
+
+// let name = 'John';
+// let Name = 'Jane';
+
+// 3. Code blocks { Used to group multiple statements together}
+
+// 4. Comments 
+
+// Single line comments
+// Multi-line comments /*
+
+// 5. Semicolon- Used when you want to separate multiple statements
+// If the value will not change, you use the const PI, console
+
+
+/*
+naming conventions
+1. ase sensitivity
+allowed characters a-z, A-Z, 0-9 (not to start), underscore _, dollar sign
+3. hyphens not allowed
+4. reserved key words
+
+
+camelCase => firstName, countryOfResidence
+PascalCase => UserProfile, SDhoppingCart, InvoiceItem
+UPPERCASE, UPPERCASE_SNAKE
+lowercase, lowercase_snake
+
+/*
+Primitive data types (basic)
+String => text
+Numbers => whole/decimal
+Boolean => true/false
+Null => intentional empty value;
+Undefined => declare a variable but do not assign a value
+
+
+
+Non_primitive (complex)
+Array - List of items ['red', 'blue']
+Objects - {key : value;}
+person {name ; }
+*/
+
+/*
+
+*/
